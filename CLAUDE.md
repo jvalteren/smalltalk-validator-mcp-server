@@ -27,7 +27,9 @@ The project implements five main tools:
 
 ## Common Commands
 
-- `uv sync` - Install dependencies and sync virtual environment
+Use Python 3.11 or newer. The local default is 3.11 and CI tests 3.11 through 3.15.
+
+- `uv sync --locked` - Install dependencies and sync virtual environment
 - `uv run pytest` - Run all tests
 - `uv run pytest tests/test_server.py` - Run server tests only
 - `uv run pytest -v` - Run tests with verbose output

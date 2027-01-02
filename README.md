@@ -51,6 +51,8 @@ See [docs/lint-checks.md](docs/lint-checks.md) for the full list of checks.
 
 ## Installation
 
+Requires Python 3.11 or newer. CI covers Python 3.11 through 3.15.
+
 ### Quick install (uvx)
 
 Run directly without cloning:
@@ -64,7 +66,7 @@ uvx --from git+https://github.com/mumez/smalltalk-validator-mcp-server.git@main 
 ```bash
 git clone https://github.com/mumez/smalltalk-validator-mcp-server.git
 cd smalltalk-validator-mcp-server
-uv sync
+uv sync --locked
 ```
 
 ## Usage
@@ -232,7 +234,7 @@ result = lint_tonel_smalltalk(tonel_content)
 
 ```bash
 # Install dependencies
-uv sync
+uv sync --locked
 
 # Run tests
 uv run pytest
